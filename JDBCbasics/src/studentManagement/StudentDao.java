@@ -80,7 +80,7 @@ public class StudentDao {
 
 	}
 
-//	It will delete feom the database 
+//	It will delete from the database 
 	public void deleteStudent(int id) {
 		Connection connection = DBconnection.getConnection();
 
